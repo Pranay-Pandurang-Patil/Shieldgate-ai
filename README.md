@@ -111,7 +111,7 @@ The platform combines rule-based threat detection with LLM-powered security anal
 
 | Component | Technologies |
 |---|---|
-| Backend | Python, Flask |
+| Backend | Python,FastAPI|
 | Frontend | React, Vite, JavaScript |
 | Styling | CSS |
 | AI Integration | Google Gemini, Groq Cloud |
