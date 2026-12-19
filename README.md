@@ -291,6 +291,16 @@ SHIELDGATE AI demonstrates how rule-based security mechanisms, risk assessment, 
 
 ---
 
+## 👨‍💻 Developer
+
+**Pranay Patil**
+
+Computer Science Engineering Student
+
+GitHub: [Pranay-Pandurang-Patil](https://github.com/Pranay-Pandurang-Patil)
+
+---
+
 ## Disclaimer
 
 SHIELDGATE AI is an experimental AI security project developed for educational, research, and demonstration purposes.
